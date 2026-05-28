@@ -1,0 +1,5 @@
+pyttsx3
+SpeechRecognition
+requests
+pyaudio  # optional: use pipwin on Windows if installation fails
+wikipedia
